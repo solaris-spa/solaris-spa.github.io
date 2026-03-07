@@ -15,7 +15,7 @@
                     <th scope="col" class="price-col">120 mins</th>
                 </tr>
             </thead>
-            <tbody>
+            <tbody class="table-group-divider">
             {% for service in site.data.services %}
                 <tr>
                     {% if site.discount_enable %}
@@ -23,6 +23,11 @@
                     <td><strike>AED {{ service.price60 }}</strike><br><span class="text-success">AED {{ service.price60d }}</span></td>
                     <td><strike>AED {{ service.price90 }}</strike><br><span class="text-success">AED {{ service.price90d }}</span></td>
                     <td><strike>AED {{ service.price120 }}</strike><br><span class="text-success">AED {{ service.price120d }}</span></td>
+                    {% elsif site.tiered_pricing_enable %}
+                    <th scope="row">{{ service.name }}{% if service.price60d %}<br><span class="text-success"><i class="fas fa-tags"></i> Discount</span>{% endif %}</th>
+                    <td>AED {{ service.price60 }}{% if service.price60d %}<br><span class="text-success">AED {{ service.price60d }}</span>{% endif %}</td>
+                    <td>AED {{ service.price90 }}{% if service.price90d %}<br><span class="text-success">AED {{ service.price90d }}</span>{% endif %}</td>
+                    <td>AED {{ service.price120 }}{% if service.price120d %}<br><span class="text-success">AED {{ service.price120d }}</span>{% endif %}</td>
                     {% else %}
                     <th scope="row">{{ service.name }}</th>
                     <td>AED {{ service.price60 }}</td>

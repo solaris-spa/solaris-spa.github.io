@@ -1,81 +1,54 @@
 ---
 -
-    name: Thai Massage
-    price60: 150
-    price90: 210
-    price120: 270
-    price60d: 120
-    price90d: 170
-    price120d: 220
--
-    name: Massage + Oil | Lotion
+    name: Thai / Swedish Massage
     price60: 200
-    price90: 280
-    price120: 360
-    price60d: 160
-    price90d: 220
-    price120d: 290
+    price90: 310
+    price120: 380
+    price60d: 170
+    price90d: 230
+    price120d: 300
 -
-    name: Massage + Hot Oil | Hot Stones
-    price60: 230
-    price90: 320
-    price120: 410
-    price60d: 180
-    price90d: 260
-    price120d: 330
+    name:  + Deep Tissue Addon
+    price60: 40
+    price90: 60
+    price120: 80
 -
-    name: Water Jet Bath + Massage
-    price60: 300
-    price90: 420
-    price120: 540
-    price60d: 240
-    price90d: 340
-    price120d: 430
+    name:  + Lotion Addon
+    price60: 30
+    price90: 40
+    price120: 50
 -
-    name: Moroccan Bath + Massage
-    price60: 300
-    price90: 420
-    price120: 540
-    price60d: 240
-    price90d: 340
-    price120d: 430
+    name: + Hot Oil Addon
+    price60: 60
+    price90: 70
+    price120: 80
 -
-    name: 4 Hands Thai Massage
-    price60: 350
-    price90: 490
-    price120: 630
-    price60d: 280
-    price90d: 390
-    price120d: 500
+    name: Couple Thai / Swedish Massage
+    price60: 440
+    price90: 670
+    price120: 800
 -
-    name: 4 Hands Massage + Oil | Lotion
-    price60: 400
-    price90: 560
-    price120: 720
-    price60d: 320
-    price90d: 450
-    price120d: 580
+    name: Water Jet / Morrocan Bath Massage
+    price60: 330
+    price90: 460
+    price120: 600
+    price60d: 300
+    price90d: 420
+    price120d: 540
 -
-    name: 4 Hands Massage + Hot Oil | Hot Stones
-    price60: 430
-    price90: 600
-    price120: 770
-    price60d: 340
-    price90d: 480
-    price120d: 620
+    name: 4 Hands Thai / Swedish Massage
+    price60: 440
+    price90: 620
+    price120: 800
+    price60d: 390
+    price90d: 540
+    price120d: 700
 -
-    name: 4 Hands Water Jet Bath + Massage
-    price60: 500
-    price90: 700
-    price120: 900
-    price60d: 400
-    price90d: 560
-    price120d: 720
--
-    name: 4 Hands Moroccan Bath + Massage
-    price60: 500
-    price90: 700
-    price120: 900
-    price60d: 400
-    price90d: 560
-    price120d: 720
+    name: 4 Hands Water Jet / Morrocan Bath Massage
+    price60: 660
+    price90: 830
+    price120: 990
+    price60d: 550
+    price90d: 720
+    price120d: 830
+
