@@ -1,16 +1,23 @@
 ---
 ---
-@use "fontawesome/variables" with (
-  $font-path: "/assets/fonts"
-);
+//@use "fontawesome/variables" with (
+//  $font-path: "/assets/fonts"
+//);
+//
+//@use "fontawesome/fontawesome";
+//
+//@use "fontawesome/fa" as fa;
+//@use "fontawesome/brands" as fab;
+//@use "fontawesome/solid" as fas;
+//@use "fontawesome/regular" as far;
 
-@use "fontawesome/fontawesome";
-
-@use "fontawesome/fa" as fa;
-@use "fontawesome/brands" as fab;
-@use "fontawesome/solid" as fas;
-@use "fontawesome/regular" as far;
 
 @import "variables";
+
+@import "fontawesome/fontawesome";
+@import "fontawesome/brands";
+@import "fontawesome/solid";
+@import "fontawesome/regular";
+
 @import "bootstrap/bootstrap";
 @import "solaris";
