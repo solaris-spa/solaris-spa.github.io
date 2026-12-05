@@ -37,25 +37,25 @@ section {
 
 .header-type-landing {
   height: 100vh;
-  background: $background-picture-gradient, url('/assets/img/masthead.jpg') no-repeat top center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/24.cropped.jpg') no-repeat top center scroll;
   background-size: cover;
 }
 
 .header-type-post-old {
   padding-top: 104px;
   padding-bottom: 32px;
-  background: $background-picture-gradient, url('/assets/img/masthead.jpg') no-repeat top center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/24.cropped.jpg') no-repeat top center scroll;
   background-size: cover;
 }
 
 .header-type-text {
   padding-top: 72px;
-  background: $background-picture-gradient, url('/assets/img/masthead.jpg') no-repeat top center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/24.cropped.jpg') no-repeat top center scroll;
   background-size: cover;
 }
 
 .header-type-text-alt {
-  background: $background-picture-gradient, url('/assets/img/masthead.jpg') no-repeat top center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/24.cropped.jpg') no-repeat top center scroll;
   background-size: cover;
   display: flex;
   align-items: center;
@@ -332,7 +332,7 @@ section {
 // -- LOCATION --
 
 #location {
-  background: $background-picture-gradient, url('/assets/img/p0.jpg') no-repeat center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/15.cropped.jpg') no-repeat center scroll;
   background-size: cover;
 }
 
@@ -371,7 +371,7 @@ section {
 // -- BOOK --
 
 #book {
-  background: $background-picture-gradient, url('/assets/img/p1.jpg') no-repeat center scroll;
+  background: $background-picture-gradient, url('/assets/img/socialmedia/5.cropped.jpg') no-repeat center scroll;
   background-size: cover;
 
   .booking-cards {
